@@ -1,0 +1,20 @@
+.row {
+    background-color: #FFF8EE;
+    color: #2F7F7B;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6 {
+    font-family: nunito;
+    font-weight: 500;
+    line-height: 1.1;
+    color: inherit;
+}
+
+.well {
+    background-color: #E8A0B4;
+}
+
+.container-fluid {
+    background-color: #2F7F7B;
+    color: white;
+}
